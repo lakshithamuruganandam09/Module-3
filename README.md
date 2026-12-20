@@ -90,3 +90,23 @@ Add code here
 
 ## Result
 Thus, the Python program to check whether a string is a palindrome without built-in functions has been written and executed successfully.
+# Tuple in Python: Check Element Existence
+
+## 🎯 Aim
+To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
+
+## 🧠 Algorithm
+1. Define a tuple `x` with some letters and numbers.
+2. Use the `in` operator to check if the string `'n'` exists within the tuple.
+3. Use the `in` operator to check if the integer `8` exists within the tuple.
+4. Print the results.
+
+## 🧾 Program
+Add code here
+<img width="346" height="210" alt="image" src="https://github.com/user-attachments/assets/f0d02dfa-432b-4d1c-a169-ad15def00e6b" />
+
+## Output
+<img width="256" height="87" alt="image" src="https://github.com/user-attachments/assets/de44ce79-9386-440f-989d-3e2c55373228" />
+
+## Result
+Thus, the Python program to check if the elements 'n' and 8 exist in a tuple has been written and executed successfully.
